@@ -1,0 +1,21 @@
+{
+  "extends": "@tsconfig/node20/tsconfig.json",
+
+  "compilerOptions": {
+    "composite": true,
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.node.tsbuildinfo",
+
+    "skipLibCheck": true,
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "allowSyntheticDefaultImports": true,
+    "noEmit": false,                  // ← важно: false
+    "types": ["node", "vite/client"]
+  },
+
+  "include": [
+    "vite.config.*",
+    "env.d.ts",
+    "shims-vue.d.ts"
+  ]
+}
